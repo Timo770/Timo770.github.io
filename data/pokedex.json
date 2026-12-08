@@ -1,0 +1,83 @@
+[
+  {
+    "id": 25,
+    "name": "Pikachu",
+    "type": "electric",
+    "hp": 100,
+    "sprite": "images/Pikachu.png",
+    "moves": [
+      {
+        "name": "Thunder Shock",
+        "type": "electric",
+        "power": 22,
+        "accuracy": 90
+      },
+      {
+        "name": "Quick Attack",
+        "type": "normal",
+        "power": 16,
+        "accuracy": 100
+      },
+      {
+        "name": "Tackle",
+        "type": "normal",
+        "power": 14,
+        "accuracy": 100
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "type": "fire",
+    "hp": 100,
+    "sprite": "images/Charmander.png",
+    "moves": [
+      {
+        "name": "Ember",
+        "type": "fire",
+        "power": 22,
+        "accuracy": 90
+      },
+      {
+        "name": "Quick Attack",
+        "type": "normal",
+        "power": 16,
+        "accuracy": 100
+      },
+      {
+        "name": "Tackle",
+        "type": "normal",
+        "power": 14,
+        "accuracy": 100
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "type": "water",
+    "hp": 100,
+    "sprite": "images/Squirtle.png",
+    "moves": [
+      {
+        "name": "Water Gun",
+        "type": "water",
+        "power": 22,
+        "accuracy": 90
+      },
+      {
+        "name": "Bubble",
+        "type": "water",
+        "power": 18,
+        "accuracy": 95
+      },
+      {
+        "name": "Tackle",
+        "type": "normal",
+        "power": 14,
+        "accuracy": 100
+      }
+    ]
+  }
+]
