@@ -4,7 +4,7 @@
     "name": "Pikachu",
     "type": "electric",
     "hp": 100,
-    "sprite": "images/Pikachu.png",
+    "sprite": "Images/Pikachu.gif",
     "moves": [
       {
         "name": "Thunder Shock",
@@ -31,7 +31,7 @@
     "name": "Charmander",
     "type": "fire",
     "hp": 100,
-    "sprite": "images/Charmander.png",
+    "sprite": "Images/Charmander.webp",
     "moves": [
       {
         "name": "Ember",
@@ -58,7 +58,7 @@
     "name": "Squirtle",
     "type": "water",
     "hp": 100,
-    "sprite": "images/Squirtle.png",
+    "sprite": "Images/Squirtle.jpg",
     "moves": [
       {
         "name": "Water Gun",
